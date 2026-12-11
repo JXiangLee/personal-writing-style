@@ -1,5 +1,15 @@
 # 个人文风改写
 
+## 一句话安装
+
+把下面这句话发给支持 Agent Skills（`SKILL.md`）的 AI Agent：
+
+> 请从 https://github.com/JXiangLee/personal-writing-style 安装 personal-writing-style。仓库根目录包含 SKILL.md，请安装到当前 Agent 的个人技能目录，并验证能否识别这个技能。
+
+安装需要 Agent 能读取 GitHub，并具备本地技能安装权限。
+
+## 在 Codex 中使用
+
 在 Codex 中输入 `$personal-writing-style` 使用。安装时将本仓库的 `SKILL.md` 复制到 `~/.codex/skills/personal-writing-style/SKILL.md`，再打开新会话。
 
 - **从论文学习**　上传能读取的 PDF 或 DOCX，输入「$personal-writing-style 这是我写的论文，请从讨论部分学习我的中文论文写法。」
