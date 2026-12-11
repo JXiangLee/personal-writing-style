@@ -13,6 +13,7 @@
 在 Codex 中输入 `$personal-writing-style` 使用。安装时将本仓库的 `SKILL.md` 复制到 `~/.codex/skills/personal-writing-style/SKILL.md`，再打开新会话。
 
 - **从论文学习**　上传能读取的 PDF 或 DOCX，输入「$personal-writing-style 这是我写的论文，请从讨论部分学习我的中文论文写法。」
+- **跨语言改论文**　「用我中文论文讨论部分的写法改这段英文讨论，保留英文输出，把主要发现和证据支持的结论放在显眼处。」也可以用英文样文改中文论文；样文语言与输出语言可自由组合。
 - **边学边改**　输入「$personal-writing-style 样文是……；草稿是……。请按样文的语气改写草稿。」
 - **通过对话建卡**　输入「$personal-writing-style 我没有现成样文，请用对照句帮我确定中文科普文章的写法。」
 - **以后再用**　输入「$personal-writing-style 用我的中文论文文风改写下面这段讨论，只给正文。」
